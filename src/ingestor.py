@@ -14,7 +14,7 @@ def get_sheets_client():
 
 def run_batch_ingest(limit=10):
     """
-    Reads 'Apollo Contacts ' from Google Sheets, finds unprocessed rows,
+    Reads 'Contacts ' from Google Sheets, finds unprocessed rows,
     runs the pipeline, and updates the Sheet.
     """
     load_dotenv()
