@@ -1,0 +1,9 @@
+pydantic>=2.0.0
+langgraph
+langchain-openai
+langchain-google-genai
+pytest
+requests
+python-dotenv
+pandas
+tavily
